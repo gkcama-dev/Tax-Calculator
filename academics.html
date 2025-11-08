@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Academics — Greenfield School</title>
+  <meta name="description" content="Academic programmes and curriculum at Greenfield School." />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="logo" class="logo">
+        <span class="school-name">Greenfield School</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-item">Home</a>
+        <a href="about.html" class="nav-item">About Us</a>
+        <a href="academics.html" class="nav-item">Academics</a>
+        <a href="contact.html" class="nav-item cta">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container academics-page">
+    <h1>Academics</h1>
+    <p>Greenfield School offers a broad curriculum from early years through to secondary levels. Below are some of our programmes and key features.</p>
+
+    <section class="courses grid">
+      <article class="card">
+        <h3>Primary Years</h3>
+        <p>Foundational literacy, numeracy and creative learning through play and projects.</p>
+      </article>
+      <article class="card">
+        <h3>Lower Secondary</h3>
+        <p>Balanced curriculum with core subjects and enriched electives (art, music, coding).</p>
+      </article>
+      <article class="card">
+        <h3>Upper Secondary</h3>
+        <p>Exam preparation, subject specialisation and university guidance.</p>
+      </article>
+    </section>
+
+    <section class="timetable">
+      <h2>Sample Weekly Timetable (Lower Secondary)</h2>
+      <table class="timetable-table" summary="Sample timetable">
+        <thead><tr><th>Time</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th></tr></thead>
+        <tbody>
+          <tr><td>08:30 - 09:15</td><td>Math</td><td>English</td><td>Science</td><td>Math</td><td>Assembly</td></tr>
+          <tr><td>09:15 - 10:00</td><td>English</td><td>Math</td><td>History</td><td>Science</td><td>PE</td></tr>
+          <tr><td>10:30 - 11:15</td><td>Science</td><td>Art</td><td>Music</td><td>IT</td><td>Library</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="foot-left">
+        <img src="assets/logo.png" alt="Greenfield logo" class="logo small">
+        <p>Greenfield School • 123 Learning Lane • Your City</p>
+      </div>
+      <div class="foot-right">
+        <p>&copy; <span id="year3"></span> Greenfield School.</p>
+      </div>
+    </div>
+  </footer>
+
+<script>
+document.getElementById('year3').textContent = new Date().getFullYear();
+const toggle = document.querySelector('.nav-toggle');
+const nav = document.querySelector('.site-nav');
+toggle.addEventListener('click', ()=> {
+  const expanded = toggle.getAttribute('aria-expanded') === 'true';
+  toggle.setAttribute('aria-expanded', String(!expanded));
+  nav.classList.toggle('open');
+});
+</script>
+</body>
+</html>

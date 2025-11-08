@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Greenfield School — Home</title>
+  <meta name="description" content="Greenfield School — A caring community focused on learning, creativity and growth." />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="Greenfield School logo" class="logo">
+        <span class="school-name">Greenfield School</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-item">Home</a>
+        <a href="about.html" class="nav-item">About Us</a>
+        <a href="academics.html" class="nav-item">Academics</a>
+        <a href="contact.html" class="nav-item cta">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Welcome to Greenfield School</h1>
+          <p>Where curiosity meets guidance. We nurture confident learners through a balanced curriculum, caring teachers and active community involvement.</p>
+          <p><a class="button" href="about.html">Learn more</a> <a class="button ghost" href="contact.html">Get in touch</a></p>
+        </div>
+        <div class="hero-art">
+          <img src="assets/hero.png" alt="Students illustration">
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights container">
+      <h2>Why choose Greenfield?</h2>
+      <div class="grid features">
+        <article class="card">
+          <h3>Strong Academics</h3>
+          <p>Structured curriculum with personalized support and regular assessments to track progress.</p>
+        </article>
+        <article class="card">
+          <h3>Creative Learning</h3>
+          <p>Project-based learning, arts and technology labs to stimulate imagination and problem solving.</p>
+        </article>
+        <article class="card">
+          <h3>Safe & Caring</h3>
+          <p>Small class sizes and a responsive pastoral care program to support each student.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container latest">
+      <h2>Latest News</h2>
+      <ul class="news-list">
+        <li><strong>Open Day:</strong> Join our open day on <time datetime="2025-11-12">November 12, 2025</time> — tours and meet our teachers.</li>
+        <li><strong>Science Fair:</strong> Student projects to be showcased on <time datetime="2025-09-30">September 30, 2025</time>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="foot-left">
+        <img src="assets/logo.png" alt="Greenfield logo" class="logo small">
+        <p>Greenfield School • 123 Learning Lane • Your City</p>
+      </div>
+      <div class="foot-right">
+        <p>Follow us: <a href="#" aria-label="Facebook">Facebook</a> • <a href="#" aria-label="Twitter">Twitter</a></p>
+        <p>&copy; <span id="year"></span> Greenfield School. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const toggle = document.querySelector('.nav-toggle');
+const nav = document.querySelector('.site-nav');
+toggle.addEventListener('click', ()=> {
+  const expanded = toggle.getAttribute('aria-expanded') === 'true';
+  toggle.setAttribute('aria-expanded', String(!expanded));
+  nav.classList.toggle('open');
+});
+</script>
+</body>
+</html>
